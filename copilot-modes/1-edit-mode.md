@@ -133,3 +133,35 @@ Template:
 ---
 
 End of Edit Mode Guide.
+
+---
+
+## Example Source Files
+
+Baseline files provided for practicing Edit Mode instructions (before transformation):
+
+TypeScript:
+
+- `examples/typescript/1-edit-mode-simple.ts`
+- `examples/typescript/2-edit-mode-advanced.ts`
+- `examples/typescript/3-edit-mode-very-complex.ts`
+
+Bash:
+
+- `examples/bash/1-edit-mode-simple.sh`
+- `examples/bash/2-edit-mode-advanced.sh`
+- `examples/bash/3-edit-mode-very-complex.sh`
+
+Java:
+
+- `examples/java/EditModeSimple.java`
+- `examples/java/EditModeAdvanced.java`
+- `examples/java/EditModeVeryComplex.java`
+
+Go:
+
+- `examples/go/edit_mode_simple.go`
+- `examples/go/edit_mode_advanced.go`
+- `examples/go/edit_mode_very_complex.go`
+
+Use each file as the "before" state; select all contents and apply the corresponding instruction from this guide in Edit Mode to see an optimal transformation.
