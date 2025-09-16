@@ -19,27 +19,3 @@ Resources to introduce "Vibe Coding" with GitHub Copilot across its three core i
 ## Data Example
 
 A sample CSV at `data/sales_data.csv` is referenced in all three guides to illustrate progressively more sophisticated data aggregation prompts.
-
-## Suggested Workshop Flow
-
-1. Concept Primer (5m): Differences between modes
-2. Ask Mode Live Demo (10m): Build & refine a TypeScript aggregation snippet
-3. Edit Mode Demo (10m): Refactor naive script into streaming version
-4. Agent Mode Demo (15m): Full feature (script + test + README)
-5. Q&A + Prompt Clinic (Remaining)
-
-## Prompt Quality Checklist
-
-- Clear objective
-- Explicit acceptance criteria
-- Constraints (versions, deps)
-- Output format stated
-- Non-goals to avoid drift
-
-## Next Ideas
-
-- Add parallel Python examples
-- Include performance benchmarking scenario
-- Provide pre/post diffs for a sample refactor
-
-Happy building!
